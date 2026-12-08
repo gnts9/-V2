@@ -343,3 +343,15 @@
   /* без 64 px под нижнюю панель */
   .resume-container > .left-sidebar { padding: 8px 8px 0; }
 }
+/* ===== акценты в тёмной колонке ===== */
+.left-sidebar .name-title h2 { color: #7fd6b8; }
+.left-sidebar .contact-group a { color: #9be6c8; }
+.left-sidebar .contact-group a:hover { color: #ffffff; }
+.left-sidebar .contact-address { color: #b9c6c0; }
+
+.contact-group .ci-wrap { display: inline-flex; align-items: center; }
+.contact-group svg.ci {
+  width: 1.05em; height: 1.05em;
+  stroke: currentColor; opacity: 0.85;
+  display: block; flex-shrink: 0;
+}
