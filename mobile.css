@@ -297,3 +297,17 @@
   .mz-bar { padding: 6px 8px calc(6px + env(safe-area-inset-bottom)); gap: 5px; font-size: 11px; }
   .mz-bar button { min-width: 36px; height: 30px; font-size: 13px; }
 }
+
+/* ===== правки для телефона ===== */
+@media (max-width: 600px) {
+  /* имя и роль по центру */
+  .name-title h1, .name-title h2 { text-align: center !important; }
+
+  /* номера списков — в размер текста */
+  .num-list > li::marker,
+  .dash-list > li::marker { font-size: 9.2px !important; font-weight: 600; }
+
+  /* плашки навыков не растягиваем */
+  .skills-grid, .skills-container { justify-content: flex-start; }
+  .skill-tag, .skills-container span { flex: 0 0 auto; padding: 2px 5px !important; }
+}
