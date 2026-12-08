@@ -312,46 +312,34 @@
   .skill-tag, .skills-container span { flex: 0 0 auto; padding: 2px 5px !important; }
 }
 
-/* ===== телефон: масштаб 1.3, динамические теги ===== */
+/* ===== телефон: финальная база 90%, теги заполняют строку ===== */
 @media (max-width: 600px) {
-  .name-title h1 { font-size: 20.5px; }
-  .name-title h2 { font-size: 12px; }
-  .contact-group { font-size: 12px; }
-  .section-header, .sidebar-section h3 { font-size: 12px; margin: 6px 0 2px; }
-  .about-content p { font-size: 12.2px; line-height: 1.22; }
-  .edu-header { font-size: 12.4px; }
-  .edu-desc { font-size: 11.6px; line-height: 1.22; }
-  .languages-list, .lang-item { font-size: 12px; }
-  .exp-company { font-size: 13.6px !important; }
-  .exp-period { font-size: 11px !important; }
-  .exp-position { font-size: 12.4px; }
-  .exp-sub-title { font-size: 12px; }
-  .exp-description, .num-list li { font-size: 12px !important; line-height: 1.2; }
-  .dash-list li { font-size: 11.8px !important; }
-  .num-list > li::marker, .dash-list > li::marker { font-size: 12px !important; font-weight: 600; }
+  .name-title h1 { font-size: 18.5px; }
+  .name-title h2 { font-size: 10.8px; }
+  .contact-group { font-size: 10.8px; }
+  .section-header, .sidebar-section h3 { font-size: 10.8px; margin: 6px 0 2px; }
+  .about-content p { font-size: 11px; line-height: 1.24; }
+  .edu-header { font-size: 11.2px; }
+  .edu-desc { font-size: 10.4px; line-height: 1.24; }
+  .languages-list, .lang-item { font-size: 10.8px; }
+  .exp-company { font-size: 12.2px !important; }
+  .exp-period { font-size: 9.9px !important; }
+  .exp-position { font-size: 11.2px; }
+  .exp-sub-title { font-size: 10.8px; }
+  .exp-description, .num-list li { font-size: 10.8px !important; line-height: 1.22; }
+  .dash-list li { font-size: 10.6px !important; }
+  .num-list > li::marker, .dash-list > li::marker { font-size: 10.8px !important; font-weight: 600; }
 
-  /* теги: заполняют строку, ключевые — первыми */
+  /* теги: заполняют строку, ключевые первыми */
   .skills-grid, .skills-container { justify-content: space-between; gap: 3px; }
   .skill-tag, .skills-container span {
     flex: 1 0 auto;
-    font-size: 10.5px !important;
+    font-size: 9.5px !important;
     padding: 2px 5px !important;
     white-space: nowrap;
   }
   .skill-tag.hi { order: -1; }
-}
 
-/* ===== заголовок «Опыт работы» — только на телефоне ===== */
-.exp-heading { display: none; }
-
-@media (max-width: 600px) {
-  .exp-heading {
-    display: block;
-    margin: 4px 0 5px;
-    color: #f4f7f5;                                   /* светлые буквы */
-    border-bottom-color: rgba(255, 255, 255, 0.28);   /* линия как у других секций */
-  }
-
-  /* убираем 64px, зарезервированные под нижнюю панель */
+  /* без 64 px под нижнюю панель */
   .resume-container > .left-sidebar { padding: 8px 8px 0; }
 }
