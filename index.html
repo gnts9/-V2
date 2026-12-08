@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=1200, initial-scale=0.6, maximum-scale=2.0, user-scalable=yes">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>Резюме — Анастасия Ганц</title>
     <link rel="icon" type="image/svg+xml" href="AAA.svg">
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -23,6 +23,158 @@
     .dl-menu a:hover,.dl-menu a:focus-visible{background:rgba(7,133,107,.92);color:#fff;outline:none}
     .dl-menu a:hover span{color:#d9f2e9}
     .dl-menu li+li{margin-top:2px}
+</style>
+<style id="mobile-adaptive">
+/* ============================================================
+   МОБИЛЬНАЯ ВЕРСИЯ (≤900px). Только раскладка и размеры шрифта.
+   HTML, порядок блоков, тексты, ссылки и скрипт не менялись.
+   На десктопе (>900px) ни одно правило отсюда не применяется.
+   ============================================================ */
+@media (max-width: 900px) {
+
+  html, body {
+    height: auto !important;
+    overflow-x: hidden !important;
+    overflow-y: visible !important;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    display: block;
+    background: #ffffff;
+  }
+
+  .resume-container {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    height: auto;
+    max-height: none;
+    margin: 0;
+    overflow: visible;
+    border-radius: 0;
+    background: transparent;
+    scrollbar-gutter: auto;
+  }
+
+  /* ---- левая колонка = тёмный блок во всю ширину ---- */
+  .left-sidebar {
+    width: 100%;
+    min-width: 0;
+    height: auto;
+    max-height: none;
+    overflow: visible;
+    padding: calc(1.1rem + env(safe-area-inset-top)) 1rem 1.4rem;
+    border-radius: 0;
+    gap: .8rem;
+  }
+
+  /* ---- правая колонка = обычный поток под ней ---- */
+  .right-content {
+    position: static;
+    top: auto;
+    right: auto;
+    bottom: auto;
+    flex: 0 0 auto;
+    width: 100%;
+    height: auto;
+    max-height: none;
+    overflow: visible;
+    padding: 1rem 1rem calc(1.6rem + env(safe-area-inset-bottom));
+    border-radius: 0;
+    scrollbar-gutter: auto;
+  }
+
+  .left-sidebar, .right-content { overflow-wrap: break-word; }
+
+  /* ---- шапка ---- */
+  .dl { margin: 0 0 .9rem; }
+  .dl > button { padding: .55rem 1rem; font-size: .84rem; }
+  .dl-menu { min-width: 244px; max-width: calc(100vw - 2rem); }
+  .dl-menu a { padding: .55rem .6rem; font-size: .82rem; }
+  .dl-menu a span { font-size: .7rem; }
+
+  .profile-img-wrapper {
+    width: 124px;
+    height: 124px;
+    margin: .1rem auto .6rem;
+  }
+
+  .name-title h1 { font-size: 1.5rem; line-height: 1.15; margin-bottom: .35rem; }
+  .name-title h2 { font-size: .9rem; letter-spacing: .06em; line-height: 1.35; }
+
+  .contacts-container { gap: .35rem .9rem; }
+  .contact-group { margin: 0; line-height: 1.25; font-size: .95rem; gap: .3rem; }
+  .contact-group img, .contact-group svg, .setka-icon { width: 1.05rem; height: 1.05rem; }
+
+  .contact-address { font-size: .88rem; padding-bottom: .8rem; margin-bottom: .4rem; }
+
+  /* ---- секции левой колонки ---- */
+  .section-header { font-size: .8rem; letter-spacing: .07em; margin-bottom: .55rem; }
+  .about-content { font-size: .95rem; line-height: 1.55; text-align: left; }
+  .about-content p { margin-bottom: .55rem; }
+
+  .edu-item { margin-bottom: .65rem; }
+  .edu-header { white-space: normal; gap: .5rem; font-size: .95rem; }
+  .edu-desc { font-size: .9rem; line-height: 1.45; text-align: left; }
+
+  .languages-list { gap: .35rem; }
+  .lang-item { font-size: .9rem; padding: .32rem .65rem; }
+
+  .skills-section { margin-top: .9rem; }
+  .skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem;
+    text-align: left;
+    line-height: 1.2;
+  }
+  .skills-grid::after { display: none; }
+  .skill-tag {
+    display: inline-block;
+    margin: 0;
+    padding: .42rem .62rem;
+    font-size: .85rem;
+    line-height: 1.25;
+    border-radius: 8px;
+    white-space: normal;
+    word-break: normal;
+  }
+
+  /* ---- карточки опыта ---- */
+  .experience-item { padding: 1rem .95rem; margin-bottom: .8rem; border-radius: 10px; }
+  .exp-header { flex-direction: column; align-items: flex-start; gap: .15rem; margin-bottom: .4rem; }
+  .exp-company { font-size: 1.05rem; line-height: 1.25; white-space: normal; }
+  .exp-period { font-size: .8rem; white-space: normal; }
+  .exp-position { font-size: .95rem; line-height: 1.3; margin-bottom: .4rem; }
+
+  .exp-description,
+  .num-list > li,
+  .dash-list > li { font-size: .95rem; line-height: 1.5; text-align: left; }
+
+  .exp-sub-title { font-size: .82rem; letter-spacing: .05em; margin: .7rem 0 .35rem; }
+  .num-list { padding-left: 1.1rem; }
+  .num-list > li { padding-left: .2rem; margin-bottom: .4rem; }
+  .num-list > li::marker { font-size: .95rem; }
+  .dash-list { padding-left: .85rem; margin: .3rem 0 .2rem; }
+  .dash-list > li { font-size: .9rem; }
+}
+
+/* На тач-экранах :hover «залипает» — меню открываем/закрываем только по тапу */
+@media (hover: none) {
+  .dl:hover .dl-menu,
+  .dl:focus-within .dl-menu {
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-6px);
+  }
+  .dl.open .dl-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+  }
+}
 </style>
 </head>
 
@@ -86,4 +238,203 @@
                 <div class="about-content">
                     <p>Руководитель с опытом развития продуктовых портфелей в Telecom, IT и FMCG. Управляла выручкой более 3млрд ₽ год к году (YoY), GM, LTV и Retention. Отвечала за финансовые результаты департамента партнёрской экосистемы МегаФона.</p>
                     <p>Сильна в построении системных омниканальных сегментных стратегий, развитии каналов и масштабировании стратегий роста на основе data-driven подхода. Имею опыт развития структуры подразделений и трансформации процессов.</p>
-                    <p>Синергия продукта, маркетинга, аналитики и технологий — мой основной рычаг для систем
+                    <p>Синергия продукта, маркетинга, аналитики и технологий — мой основной рычаг для системного роста коммерческой эффективности. Объединяю команды вокруг бизнес‑целей и принимаю решения через влияние на P&L. Умею находить баланс между прибылью компании и клиентской удовлетворенностью. Фокус — измеримый результат</p>
+                 
+                </div>
+            </div>
+
+            <div class="sidebar-section">
+                <h3 class="section-header">Образование</h3>
+                <div class="edu-item">
+                    <div class="edu-header">
+                        <span>МГТУ «СТАНКИН»</span>
+                        <span>2026</span>
+                    </div>
+                    <div class="edu-desc">Искусство управлять данными (Data Scientist - Python, ML/AI) — Специалист по информационным системам</div>
+                </div>
+                <div class="edu-item">
+                    <div class="edu-header">
+                        <span>Growth Academy</span>
+                        <span>2022</span>
+                    </div>
+                    <div class="edu-desc">Growth Hacking</div>
+                </div>
+                <div class="edu-item">
+                    <div class="edu-header">
+                        <span>НИУ МГСУ, Москва</span>
+                        <span>2015</span>
+                    </div>
+                    <div class="edu-desc">Институт экономики, управления и информационных систем в строительстве и недвижимости — Экономика и управление на предприятии в строительстве</div>
+                </div>
+            </div>
+
+            <div class="languages-section">
+                <h3 class="section-header">Языки</h3>
+                <ul class="languages-list">
+                    <li class="lang-item">Русский — Родной</li>
+                    <li class="lang-item">Английский — B2</li>
+                </ul>
+            </div>
+
+            <div class="skills-section">
+                <div class="skills-grid">
+                    <span class="skill-tag">Разработка стратегий продвижения</span>
+                    <span class="skill-tag">CJM</span>
+                    <span class="skill-tag">P&amp;L</span>
+                    <span class="skill-tag">Performance Marketing</span>
+                    <span class="skill-tag">McKinsey</span>
+                    <span class="skill-tag">UI/UX</span>
+                    <span class="skill-tag">Подписки</span>
+                    <span class="skill-tag">Monetization</span>
+                    <span class="skill-tag">Retention</span>
+                    <span class="skill-tag">Activation</span>
+                    <span class="skill-tag">Cohort Analysis</span>
+                    <span class="skill-tag">E-Commerce</span>
+                    <span class="skill-tag">CustDev</span>
+                    <span class="skill-tag">Оптимизация затрат</span>
+                    <span class="skill-tag">SQL</span>
+                    <span class="skill-tag">Риск-менеджмент</span>
+                    <span class="skill-tag">CX</span>
+                    <span class="skill-tag">Digital Marketing</span>
+                    <span class="skill-tag">Product Metrics</span>
+                    <span class="skill-tag">Start-up</span>
+                    <span class="skill-tag">Воронки</span>
+                    <span class="skill-tag">A/B Test</span>
+                    <span class="skill-tag">Управление командами</span>
+                    <span class="skill-tag">Growth Hacking</span>
+                    <span class="skill-tag">CPA</span>
+                    <span class="skill-tag">Revenue Growth</span>
+                    <span class="skill-tag">Power BI</span>
+                    <span class="skill-tag">Jira</span>
+                    <span class="skill-tag">CVM</span>
+                    <span class="skill-tag">Figma</span>
+                    <span class="skill-tag">SaaS</span>
+                    <span class="skill-tag">Agile</span>
+                    <span class="skill-tag">Python</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- ===== ПРАВАЯ КОЛОНКА ===== -->
+        <main class="right-content">
+
+            <!-- 1. Проектная деятельность -->
+            <div class="experience-item">
+                <div class="exp-header">
+                    <span class="exp-company">Консалтинг · проектная работа</span>
+                    <span class="exp-period">Февраль 2025 — по н.в.</span>
+                </div>
+                <div class="exp-position">Независимый консультант: маркетплейсы и продуктовые MVP</div>
+
+                <ol class="num-list">
+                    <li>Консалтинг для продавцов Wildberries: GTM, выбор ниши с GM 20%, юнит-экономика; отсекла сценарии с отрицательным вкладом в P&L до запуска;</li>
+                    <li>Развила MVP для e-commerce: сегмент, ценностное предложение, юнит-экономика, модель монетизации. Проект приостановлен решением команды;</li>
+                    <li>Усилила экспертизу в Data Science: ML/LLM (Python) — AI в продукте и маркетинге; ранжирование в каналах (транскрибация, модели склонности).</li>
+                </ol>
+            </div>
+
+            <!-- 2. Эр-1 (IT ЭР-Телеком) -->
+            <div class="experience-item">
+                <div class="exp-header">
+                    <span class="exp-company">Эр-1 (IT ЭР-Телеком)</span>
+                    <span class="exp-period">Апрель 2024 — Сентябрь 2024</span>
+                </div>
+                <div class="exp-position">Руководитель по развитию эффективности (CVM)</div>
+                <p class="exp-description">Провела аудит и определила точки роста системы продвижения SaaS (BSS) в +10 каналах: цифровые "Дoм.ру" и "Умный Дом.ру", голосовые, офлайн:</p>
+
+                <div class="exp-sub-title">Результаты:</div>
+                <ol class="num-list">
+                    <li>Перераспределила бюджет в каналы с окупаемостью, затраты -20% без потери выручки;</li>
+                    <li>Трансформировала продажи, инкремент +100 млн ₽ (Робот vs ФОТ ТМ, EBITDA);</li>
+                    <li>Перестроила механики up-sell, cross-sell, down-sell (↑Revenue, GM, CR в оплату, Sales);</li>
+                    <li>Развила аналитику (КГ/ЦГ & бизнес-метрики), сценарии IVR, RTIM персонализации (AI);</li>
+                    <li>Управляла матричными командами +50 человек и +100 проектами (RICE, HADI, Roadmap).</li>
+                </ol>
+
+        
+            </div>
+
+            <!-- 3. МегаФон -->
+            <div class="experience-item">
+                <div class="exp-header">
+                    <span class="exp-company">МегаФон</span>
+                    <span class="exp-period">Ноябрь 2018 — Октябрь 2023</span>
+                </div>
+                <div class="exp-position">Руководитель отдела новых услуг и партнёрств, Экосистема (CVM, CEO-3)</div>
+                <p class="exp-description">Развила с нуля и масштабировала экосистемный продуктовый портфель. Выстроила систему управления сложными транзакционными продуктами на базе > 40млн (B2B2C, BSS и DCB-механизм, SaaS, RevShare, Startup, FinTech, Ecom).</p>
+
+                <div class="exp-sub-title">Результаты:</div>
+                <ol class="num-list">
+                    <li>+30% YoY выручки портфеля при GM &gt; 500 млн ₽;</li>
+                    <li>+150% CR, +50% AOV, +30% T2Paid, +20% WB, +15% LTV, +5% Retention;</li>
+                    <li>+500 000 пользователей в MVP-продукт за квартал;</li>
+                    <li>tNPS из отрицательного значения → +70% при росте Revenue;</li>
+                    <li>–50% затрат за счёт перехода в digital-каналы при росте DAU/MAU;</li>
+                    <li>+млн ₽ выручки с нуля: VKCombo, ЯндексПлюс, МегаФонПлюс.</li>
+                </ol>
+
+                <div class="exp-sub-title">Управление и стратегия:</div>
+                <ol class="num-list">
+                    <li>Управляла портфелем +50 партнёров различных категорий: START, ИВИ, Викторины, Ozon, Kids360, Х5, др.;</li>
+                    <li>Организовала команды: +7 сотрудников, 150+ в матрице (Agile, KPI, ИПР, развитие);</li>
+                    <li>Внедряла проекты и механики: бандлы с кредитными и телеком услугами, лояльность, миграции (McKinsey, репрайсы, opt-out/in, МегаСилы);</li>
+                    <li>
+                        Управляла эффективностью и HADI-циклами от идеи до результатов, контроль на 360°:
+                        <ul class="dash-list">
+                            <li>анализ рынка и ЦА, когортный анализ (P&amp;L, CPA); ЦМК, план-факт-прогноз;</li>
+                            <li>бюджетирование, лидогенерация, управление ожиданиями и результатом;</li>
+                            <li>УТП, контент, скрипты и медиаплан, CJM, CX, UX/UI, КП; A/B-тесты → Scale;</li>
+                            <li>матрицы ЖЦК: привлечение, онбординг, вовлечение, удержание, реактивация;</li>
+                            <li>оценка рисков; бизнес-логика; персонализация; воронки продвижения;</li>
+                            <li>Идея → MVP → Full; автоматизация CRM; CustDev, JTBD; подрядчики;</li>
+                            <li>экосистемность и рост потенциала продукта, сегмента, канала, аналитики.</li>
+                        </ul>
+                    </li>
+                    <li>Ранжировала CRM-запуски через ручные и Big Data модели (RTIM/ML) в 20+ каналах с развитием их функционала: App, Web, Landing, Banner, Pop-up, Push, SMS, Email, USSD, SMM, ТМ, КЦ, Роботы, IVR-чаты, Геймификация, Ритейл, Фишинг, PKH.</li>
+                </ol>
+            </div>
+
+            <!-- 4. SC Johnson -->
+            <div class="experience-item">
+                <div class="exp-header">
+                    <span class="exp-company">SC Johnson (Россия)</span>
+                    <span class="exp-period">Сентябрь 2015 — Август 2018</span>
+                </div>
+                <div class="exp-position">Финансовый аналитик</div>
+                <p class="exp-description">Управляла финансовой эффективностью продуктовых категорий одной из стран:</p>
+
+                <ol class="num-list">
+                    <li>Оборот &gt; 1 млрд ₽ при росте GM категорий +10%(GAAP: S&amp;OP, P&amp;L);</li>
+                    <li>Управляла бюджетом 70 млн₽ в разрезе: статей затрат, продуктовой матрицы и каналов ;</li>
+                    <li>Автоматизировала процессы ручной смежной отчётности (–20% трудозатрат);</li>
+                    <li>Разрабатывала модели для управления портфелем и GM категорий (калькуляторы);</li>
+                    <li>Формировала политику коммерческих расходов по клиентским сделкам;</li>
+                    <li>Обучала команды продаж, маркетинга и стажеров.</li>
+                </ol>
+
+                
+            </div>
+        </main>
+    </div>
+
+<script>
+    (function () {
+        var dl = document.querySelector('.dl');
+        if (!dl) return;
+        var btn = dl.querySelector('button');
+        btn.addEventListener('click', function (e) {
+            e.stopPropagation();
+            var open = dl.classList.toggle('open');
+            btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+        document.addEventListener('click', function () {
+            dl.classList.remove('open');
+            btn.setAttribute('aria-expanded', 'false');
+        });
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape') { dl.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }
+        });
+    })();
+</script>
+</body>
+</html>
